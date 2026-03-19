@@ -1,0 +1,13 @@
+# Python environments and cache
+venv/
+__pycache__/
+*.pyc
+
+# Project specific heavy files and folders
+medical_scans/
+labeled_scans/
+lightning_logs/
+data/
+
+# OS generated files
+.DS_Store
